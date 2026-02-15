@@ -180,3 +180,9 @@ img {
   /* For dark mode */
   filter: grayscale(var(--image-grayscale)) opacity(var(--image-opacity));
 }
+
+@keyframes rotate {
+  to {
+    transform: rotate(1turn);
+  }
+}
