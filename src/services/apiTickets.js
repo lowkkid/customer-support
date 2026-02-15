@@ -53,6 +53,15 @@ export async function getTicket(id) {
     }
 }
 
+export async function getStats() {
+    try {
+        const res = await api.get(`/messages/stats`);
+        return res.data;
+    } catch (err) {
+        handleApiError(err);
+    }
+}
+
 export async function resolveTicket(id) {
     try {
         const res = await api.patch(`/messages/${id}/resolve`);

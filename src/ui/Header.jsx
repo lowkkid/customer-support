@@ -1,6 +1,5 @@
 import defaultAvatar from "../assets/default-user.jpg";
 
-import DarkModeToggle from "./DarkModeToggle.jsx";
 import { HiArrowRightOnRectangle } from "react-icons/hi2";
 import ButtonIcon from "./ButtonIcon.jsx";
 
@@ -14,7 +13,6 @@ function Header() {
           alt="avatar"
         />
       </div>
-      <DarkModeToggle />
       <ButtonIcon>
         <HiArrowRightOnRectangle />
       </ButtonIcon>
