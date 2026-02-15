@@ -39,7 +39,7 @@ const router = createBrowserRouter([
                 element: <Tickets />,
             },
             {
-                path: "ticket/:id",
+                path: "tickets/:id",
                 element: <Ticket />,
             },
         ],

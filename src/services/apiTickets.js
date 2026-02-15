@@ -1,4 +1,6 @@
 import api from "./api.js";
+import { handleApiError} from "./api.js";
+
 
 export async function getTickets({ priorityFilter, categoryFilter, statusFilter, sortBy, pageNumber, pageSize }) {
     try {
@@ -38,10 +40,24 @@ export async function getTickets({ priorityFilter, categoryFilter, statusFilter,
             count: res.data.totalElements,
         };
     } catch (err) {
-        if (typeof err.response?.data === "string") {
-            throw new Error(err.response?.data);
-        } else {
-            throw new Error(err.message);
-        }
+        handleApiError(err);
+    }
+}
+
+export async function getTicket(id) {
+    try {
+        const res = await api.get(`/messages/${id}`);
+        return res.data;
+    } catch (err) {
+        handleApiError(err);
+    }
+}
+
+export async function resolveTicket(id) {
+    try {
+        const res = await api.patch(`/messages/${id}/resolve`);
+        return res.data;
+    } catch (err) {
+        handleApiError(err);
     }
 }

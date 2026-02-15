@@ -27,14 +27,15 @@ function Header({ children }) {
   );
 }
 
-function Row({ children, style }) {
+function Row({ children, style, onClick }) {
   const context = useContext(TableContext);
 
   return (
     <div
-      className="grid gap-x-[2.4rem] items-center px-[2.4rem] py-[1.2rem] transition-none [&:not(:last-child)]:border-b [&:not(:last-child)]:border-grey-100"
+      className={`grid gap-x-[2.4rem] items-center px-[2.4rem] py-[1.2rem] transition-none [&:not(:last-child)]:border-b [&:not(:last-child)]:border-grey-100${onClick ? " cursor-pointer hover:bg-grey-50" : ""}`}
       style={{ ...style, gridTemplateColumns: context.columns }}
       role="row"
+      onClick={onClick}
     >
       {children}
     </div>

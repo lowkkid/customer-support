@@ -11,14 +11,15 @@ function TicketsTable() {
     if (!tickets.length) return <p>No tickets could be found.</p>;
 
     return (
-            <Table columns="0.6fr 1.5fr 1fr 1fr 1.4fr 1fr 1fr">
+            <Table columns="0.6fr 1fr 2.2fr 1fr 1.3fr 1.1fr 1fr">
                 <Table.Header>
                     <div>ID</div>
-                    <div>Customer name</div>
+                    <div>Customer</div>
+                    <div>Message</div>
                     <div>Date</div>
-                    <div>Category</div>
                     <div>Priority</div>
-                    <div>Resolved</div>
+                    <div>Category</div>
+                    <div>Status</div>
                 </Table.Header>
 
                 <Table.Body

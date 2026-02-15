@@ -37,13 +37,13 @@ function TicketsTableOperation() {
 
             <SortBy
                 options={[
-                    { value: "createdAt-desc", label: "Sort by date (recent first)" },
-                    { value: "createdAt-asc", label: "Sort by date (earlier first)" },
                     {
                         value: "priority-desc",
                         label: "Sort by priority (higher priority ones first)",
                     },
                     { value: "priority-asc", label: "Sort by priority (lower priority ones first)" },
+                    { value: "createdAt-desc", label: "Sort by date (recent first)" },
+                    { value: "createdAt-asc", label: "Sort by date (earlier first)" },
                 ]}
             />
         </TableOperations>

@@ -16,7 +16,7 @@ export default function useTickets() {
     const statusFilterValue = searchParams.get("status") || "UNRESOLVED";
     const statusFilter = { field: "status", value: statusFilterValue };
 
-    const sortByValue = searchParams.get("sortBy") || "createdAt-desc";
+    const sortByValue = searchParams.get("sortBy") || "priority-desc";
     const [sortByField, sortByDirection] = sortByValue.split("-");
     const sortBy = { field: sortByField, direction: sortByDirection };
 

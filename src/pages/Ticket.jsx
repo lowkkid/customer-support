@@ -1,14 +1,7 @@
-import Heading from "../ui/Heading";
-import Row from "../ui/Row";
+import TicketDetail from "../features/tickets/TicketDetail";
 
 function Ticket() {
-    return (
-        <>
-            <Row type="horizontal">
-                <Heading size="lg">Ticket</Heading>
-            </Row>
-        </>
-    );
+    return <TicketDetail />;
 }
 
 export default Ticket;
